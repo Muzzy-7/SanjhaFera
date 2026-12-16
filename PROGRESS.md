@@ -1,6 +1,6 @@
 # Engineering progress
 
-T01 is technically ready. Execution awaits explicit Phase 6 approval. No assignments to individual developers have been assumed. A dash means no record. Owners append their name to the stream on claim.
+Phase 6 was approved and the reviewed T01 repository baseline was integrated. No assignments to individual developers have been assumed. A dash means no record. Owners append their name to the stream on claim.
 
 - **NOT STARTED** has outstanding predecessors.
 - **READY** has all dependencies completed, no blocker and an available write scope.
@@ -13,8 +13,8 @@ The integrator updates rows after each merge or blocker change, promotes all eli
 
 | Task | Milestone | Depends on | Owner | Status | PR or SHA | Evidence | Blocker | Notes |
 |---|---|---|---|---|---|---|---|---|
-| T01 | M1 | None | Platform | READY | - | - | - | Establish the repository boundary |
-| T02 | M1 | T01 | Platform | NOT STARTED | - | - | - | Lock development tools |
+| T01 | M1 | None | Platform | COMPLETED | 1c7b6d2d39c329f24bb772bbbe6bffcb8ac2af94 | 20 complete SHA-256 matches; 14 approved infrastructure files; 11 empty markers; 17 passing ignore probes | - | Reviewed baseline established on main |
+| T02 | M1 | T01 | Platform | READY | - | - | - | Lock development tools |
 | T03 | M1 | T02 | API | NOT STARTED | - | - | - | Freeze wire and port types |
 | T04 | M1 | T02 | Platform | NOT STARTED | - | - | - | Isolate three database identities |
 | T05 | M1 | T03, T04 | Data | NOT STARTED | - | - | - | Migrate world and supply |
