@@ -1,0 +1,61 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, builds and caches
+.venv/
+venv/
+env/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Coverage and test reports
+.coverage
+.coverage.*
+coverage/
+coverage.xml
+htmlcov/
+test-results/
+test-reports/
+playwright-report/
+junit*.xml
+
+# Runtime state and backups
+*.log
+logs/
+*.db
+*.db-*
+*.sqlite*
+*.dump
+*.sql.gz
+*.backup
+dumps/
+volumes/
+pgdata/
+
+# Local model weights and offline bundles
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+offline/
+*.tar
+*.tar.*
+*.tgz
+*.zip
+*.7z
+*.whl
